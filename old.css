@@ -1,0 +1,151 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: rgb(255, 255, 255);
+
+}
+
+header{
+            background-color: rgba(48, 54, 59, 0.507);
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            color: rgba(255, 255, 255, 0.719);
+            height: 5vh;
+            border-radius: 100px;
+}
+
+
+a{
+     text-decoration: none;
+     color: rgb(255, 255, 255);
+}
+body{
+    background-color: rgba(48, 54, 59, 0.863);
+    font-size: 20px;
+}
+
+article{
+    background-color: rgb(48, 54, 59);
+    border-radius: 20px;
+    padding: 0 5% ;
+    margin: 30px;
+}
+
+footer{
+    background-color: rgb(48, 54, 59, 0.507);
+    border-radius: 20px;
+    padding: 0 10% ;
+    margin: 30px ;
+}
+
+nav li{
+    list-style: none;
+}
+
+
+nav ul{
+     display: flex;
+     justify-content: space-around;
+    width: 100%;
+}
+
+nav{
+    width: 80%;
+}
+
+
+main{
+    padding: 2%;
+}
+
+
+
+div{
+    display: flex;
+    justify-content: space-around;
+    padding: 2%;
+    gap: 10px;
+}
+
+.burger{
+    display: none;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 22px;
+    cursor: pointer;
+    top: 10px;
+    z-index: 99;
+    right: 10px;
+}
+
+.burger span{
+    height: 2px;
+    background-color: rgb(255, 255, 255);
+    
+}
+
+
+
+
+header{
+ position: sticky;
+  top: 0;            
+  z-index: 100;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+    body {
+        font-size: 18px;
+    }
+
+    header {
+        padding: 10px 15px;
+    }
+}
+
+
+
+
+
+@media (max-width: 548px) {
+.burger.active span:nth-child(1){
+transform: translateY(8px) rotate(45deg);
+}
+.burger.active span:nth-child(2){
+display: none;
+}
+.burger.active span:nth-child(3){
+transform: translateY(-8px) rotate(-45deg);
+display: none;
+}
+}
